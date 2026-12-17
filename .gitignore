@@ -1,0 +1,5 @@
+# ignore the virtual env
+fastenv/
+
+# ignore personal VS Code notes folder
+.out-of-code-insights/
